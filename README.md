@@ -1,5 +1,4 @@
-# KrishiRakshak
-Local hackathon prototype for testing tomato, potato and bell pepper leaf screening in Nepal.
+
 
 ## Windows
 Extract the whole ZIP to a writable folder. Install 64-bit Python 3.12 or 3.13 with the Python launcher. Double-click Start.bat. First launch installs packages in .venv and needs internet. Keep the terminal open and visit http://127.0.0.1:8501 if needed. Stop with Ctrl+C.
